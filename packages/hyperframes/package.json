@@ -1,0 +1,24 @@
+{
+  "name": "hyperframes",
+  "version": "1.0.0",
+  "description": "Render AgentGPT agent sessions as static HTML frames",
+  "main": "dist/index.js",
+  "bin": {
+    "hyperframes": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.11.18",
+    "typescript": "^5.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
