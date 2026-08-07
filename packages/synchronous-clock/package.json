@@ -1,0 +1,27 @@
+{
+  "name": "synchronous-clock",
+  "version": "1.0.0",
+  "description": "A Remotion video showing a clock synchronized with the video timeline",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "dev": "npx remotion studio src/Root.tsx",
+    "render": "npx remotion render src/Root.tsx SynchronousClock out/clock.mp4",
+    "render:still": "npx remotion still src/Root.tsx SynchronousClock out/clock-still.png"
+  },
+  "dependencies": {
+    "remotion": "4.0.457",
+    "@remotion/cli": "4.0.457",
+    "@remotion/renderer": "4.0.457",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.11.18",
+    "@types/react": "^18.0.26",
+    "@types/react-dom": "^18.2.4",
+    "typescript": "^5.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
